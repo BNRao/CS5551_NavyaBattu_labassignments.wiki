@@ -24,6 +24,11 @@ Login Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Loginpage.png)
 
+Traffic (Home Page)
+
+![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Traffic%20wiki.png)
+
 Jslint Login Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Login%20pw.png)
+
