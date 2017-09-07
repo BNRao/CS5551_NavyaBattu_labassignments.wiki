@@ -13,3 +13,8 @@ https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Registrati
 Wireframe Traffic page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Home%20Page.png)
+
+MainPage with Login and Register Buttons
+
+![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Main.png)
+
