@@ -23,3 +23,7 @@ Registration Page
 Login Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Loginpage.png)
+
+Jslint Login Page
+
+![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Login%20pw.png)
