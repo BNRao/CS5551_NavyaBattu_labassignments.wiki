@@ -28,7 +28,7 @@ Login Page
 
 Traffic (Home Page)
 
-![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Traffic%20wiki.png)
+![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Trafficcc.png)
 
 Jslint Login Page
 
