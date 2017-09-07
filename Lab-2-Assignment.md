@@ -8,7 +8,7 @@ Wireframe Main Page
 
 Wireframe Registration Page
 
-
+https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Registration.png
 
 Wireframe Traffic page
 
