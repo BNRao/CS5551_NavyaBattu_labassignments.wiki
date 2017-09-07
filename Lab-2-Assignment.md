@@ -1,6 +1,8 @@
-Wireframe Main Page
+Wireframe Login Page
 
+(https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Login.png)
 
+Wireframe Registration Page
 
 
 
