@@ -1,9 +1,11 @@
 Wireframe Login Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Login.png)
+
 Wireframe Main Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Main%20Page.png)
+
 
 Wireframe Registration Page
 ![]( https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Registration.png)
