@@ -19,3 +19,7 @@ MainPage with Login and Register Buttons
 Registration Page
 
 ![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Registerrrr.png)
+
+Login Page
+
+![](https://github.com/BNRao/CS5551_NavyaBattu_labassignments/blob/master/Loginpage.png)
